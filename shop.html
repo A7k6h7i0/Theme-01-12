@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop the full Clotya collection — women's, men's, kids' fashion and accessories." />
+  <title>Shop — Clotya Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/shop.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><rect width='36' height='36' rx='6' fill='%231a1a1a'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23c8a97e' font-size='20' font-family='Georgia'>C</text></svg>" />
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div class="loading-screen" id="loader">
+  <div class="loading-logo">Clot<span>ya</span></div>
+  <div class="loading-bar"><div class="loading-fill"></div></div>
+</div>
+
+<!-- Overlay -->
+<div class="overlay-backdrop"></div>
+
+<!-- Announcement Bar -->
+<div class="announcement-bar">
+  <div class="container">
+    <div class="announcement-slide">
+      <div class="announcement-item">Free Shipping on orders over $75 — <a href="#">Shop Now</a></div>
+    </div>
+    <div class="announcement-links">
+      <a href="shop.html">New Arrivals</a><span>|</span><a href="#">Help</a>
+    </div>
+    <button class="ann-close" aria-label="Close">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- Header (same as index) -->
+<header class="site-header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <div class="logo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.13z"/></svg></div>
+        <div class="logo-text"><span class="logo-name">Clotya</span><span class="logo-tagline">Fashion Store</span></div>
+      </a>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link active">Shop</a></li>
+          <li><a href="shop.html" class="nav-link">Women</a></li>
+          <li><a href="shop.html" class="nav-link">Men</a></li>
+          <li><a href="shop.html" class="nav-link">Kids</a></li>
+          <li><a href="shop.html" class="nav-link" style="color:var(--clr-red)">Sale</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <form class="header-search-form">
+          <input type="search" placeholder="Search products…" /><button type="submit" class="header-search-btn"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/></svg></button>
+        </form>
+        <button class="icon-btn" data-search-open><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/></svg></button>
+        <a href="wishlist.html" class="icon-btn"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg><span class="count wishlist-count" style="display:none">0</span></a>
+        <a href="#" class="icon-btn"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></a>
+        <button class="icon-btn" data-cart-open><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg><span class="count cart-count" style="display:none">0</span></button>
+        <button class="icon-btn mobile-menu-btn"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav">
+  <div class="mobile-nav-header">
+    <span class="logo-name">Clotya</span>
+    <button class="mobile-nav-close"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+  </div>
+  <div class="mobile-nav-body">
+    <div class="mobile-nav-item"><a href="index.html" class="mobile-nav-link">Home</a></div>
+    <div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">All Products</a></div>
+    <div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Women</a></div>
+    <div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Men</a></div>
+    <div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Kids</a></div>
+    <div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link" style="color:var(--clr-red)">Sale</a></div>
+  </div>
+</nav>
+
+<!-- Search Overlay -->
+<div class="search-overlay">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="color:rgba(255,255,255,.4);flex-shrink:0;margin-left:8px"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/></svg>
+      <input type="search" class="search-big-input" placeholder="Search for products…" />
+      <button class="search-close-btn"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── PAGE HERO / BREADCRUMB ─────────────────────────────────── -->
+<section class="shop-hero">
+  <div class="shop-hero-bg"></div>
+  <div class="shop-hero-overlay"></div>
+  <div class="container shop-hero-content">
+    <h1 class="shop-hero-title">All Products</h1>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span aria-current="page">Shop</span>
+    </nav>
+  </div>
+</section>
+
+<!-- ─── SHOP LAYOUT ────────────────────────────────────────────── -->
+<div class="shop-layout">
+  <div class="container">
+    <div class="shop-inner">
+
+      <!-- ── SIDEBAR ──────────────────────────────────────────── -->
+      <aside class="shop-sidebar" id="shopSidebar">
+        <div class="sidebar-header">
+          <h3 class="sidebar-title">Filter Products</h3>
+          <button class="sidebar-reset" id="clearFilters">Clear All</button>
+        </div>
+
+        <!-- Search -->
+        <div class="sidebar-section">
+          <h4 class="sidebar-section-title">Search</h4>
+          <div class="sidebar-search">
+            <input type="search" placeholder="Search products…" class="sidebar-search-input" />
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/></svg>
+          </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="sidebar-section">
+          <h4 class="sidebar-section-title sidebar-toggle-btn" data-target="cat-list">Categories <span>▾</span></h4>
+          <ul class="sidebar-list" id="cat-list">
+            <li><label class="sidebar-check"><input type="checkbox" checked /><span>All Products (940)</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Women (284)</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Men (196)</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Kids (142)</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Accessories (318)</span></label></li>
+          </ul>
+        </div>
+
+        <!-- Price Range -->
+        <div class="sidebar-section">
+          <h4 class="sidebar-section-title sidebar-toggle-btn" data-target="price-range">Price Range <span>▾</span></h4>
+          <div class="sidebar-price" id="price-range">
+            <div class="price-range-wrap">
+              <input type="range" class="price-slider" id="priceMin" min="0" max="500" value="0" />
+              <input type="range" class="price-slider" id="priceMax" min="0" max="500" value="500" />
+            </div>
+            <div class="price-range-labels">
+              <span id="priceMinLabel">$0</span>
+              <span id="priceMaxLabel">$500</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Size -->
+        <div class="sidebar-section">
+          <h4 class="sidebar-section-title sidebar-toggle-btn" data-target="size-list">Size <span>▾</span></h4>
+          <div class="sidebar-sizes" id="size-list">
+            <button class="sidebar-size active">XS</button>
+            <button class="sidebar-size active">S</button>
+            <button class="sidebar-size">M</button>
+            <button class="sidebar-size">L</button>
+            <button class="sidebar-size">XL</button>
+            <button class="sidebar-size">XXL</button>
+          </div>
+        </div>
+
+        <!-- Color -->
+        <div class="sidebar-section">
+          <h4 class="sidebar-section-title sidebar-toggle-btn" data-target="color-list">Color <span>▾</span></h4>
+          <div class="sidebar-colors" id="color-list">
+            <button class="sidebar-color-btn active" style="background:#1a1a1a" title="Black"></button>
+            <button class="sidebar-color-btn" style="background:#fff;border:2px solid #ddd" title="White"></button>
+            <button class="sidebar-color-btn" style="background:#c8a97e" title="Camel"></button>
+            <button class="sidebar-color-btn" style="background:#4a7c5e" title="Forest Green"></button>
+            <button class="sidebar-color-btn" style="background:#8294c4" title="Blue"></button>
+            <button class="sidebar-color-btn" style="background:#c48282" title="Rose"></button>
+            <button class="sidebar-color-btn" style="background:#c4c467" title="Yellow"></button>
+            <button class="sidebar-color-btn" style="background:#a882c4" title="Purple"></button>
+          </div>
+        </div>
+
+        <!-- Brand -->
+        <div class="sidebar-section">
+          <h4 class="sidebar-section-title sidebar-toggle-btn" data-target="brand-list">Brand <span>▾</span></h4>
+          <ul class="sidebar-list" id="brand-list">
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Essentials</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Luxe Line</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Classic Co.</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Urban</span></label></li>
+            <li><label class="sidebar-check"><input type="checkbox" /><span>Studio</span></label></li>
+          </ul>
+        </div>
+
+        <!-- Rating -->
+        <div class="sidebar-section">
+          <h4 class="sidebar-section-title sidebar-toggle-btn" data-target="rating-list">Rating <span>▾</span></h4>
+          <ul class="sidebar-list" id="rating-list">
+            <li><label class="sidebar-check"><input type="radio" name="rating" /><span>★★★★★ 5 Stars</span></label></li>
+            <li><label class="sidebar-check"><input type="radio" name="rating" /><span>★★★★☆ 4+ Stars</span></label></li>
+            <li><label class="sidebar-check"><input type="radio" name="rating" /><span>★★★☆☆ 3+ Stars</span></label></li>
+          </ul>
+        </div>
+
+      </aside>
+
+      <!-- ── MAIN CONTENT ─────────────────────────────────────── -->
+      <main class="shop-main">
+
+        <!-- Top Bar -->
+        <div class="shop-topbar">
+          <div class="shop-results">
+            Showing <strong>1–16</strong> of <strong>940</strong> products
+          </div>
+          <div class="shop-controls">
+            <button class="mobile-filter-btn" id="mobileFilterBtn">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
+              Filters
+            </button>
+            <div class="shop-sort">
+              <select class="sort-select" id="sortSelect">
+                <option value="newest">Newest First</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="popular">Most Popular</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+            <div class="view-toggle">
+              <button class="view-btn active" data-view="grid" aria-label="Grid view">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+              </button>
+              <button class="view-btn" data-view="list" aria-label="List view">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Filters -->
+        <div class="active-filters">
+          <span class="active-filter-tag">Women <button>×</button></span>
+          <span class="active-filter-tag">Size: S <button>×</button></span>
+          <button class="clear-all-btn" id="clearFilters2">Clear All</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid shop-products-grid" id="shopGrid">
+
+          <!-- 16 Product Cards -->
+          <!-- Card template repeated with variation -->
+          <article class="product-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-1"></div>
+              <div class="product-badges"><span class="badge badge-new">New</span></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Floral Midi Dress"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+                <a href="product.html" class="product-action-btn"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Essentials</div><h3 class="product-name"><a href="product.html">Floral Wrap Midi Dress</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(128)</span></div><div class="product-price"><span class="price-current">$89.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="60">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-2"></div>
+              <div class="product-badges"><span class="badge badge-sale">-30%</span></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Linen Blazer"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Luxe Line</div><h3 class="product-name"><a href="product.html">Relaxed Linen Blazer</a></h3><div class="product-rating"><div class="stars">★★★★☆</div><span class="rating-count">(74)</span></div><div class="product-price"><span class="price-current">$112.00</span><span class="price-original">$159.00</span><span class="price-discount">-30%</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-3"></div>
+              <div class="product-badges"><span class="badge badge-hot">Hot</span></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Oxford Shirt"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Classic Co.</div><h3 class="product-name"><a href="product.html">Premium Oxford Shirt</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(203)</span></div><div class="product-price"><span class="price-current">$64.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-4"></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Wide-Leg Trousers"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Studio</div><h3 class="product-name"><a href="product.html">High-Waist Wide-Leg Trousers</a></h3><div class="product-rating"><div class="stars">★★★★☆</div><span class="rating-count">(56)</span></div><div class="product-price"><span class="price-current">$78.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-5"></div>
+              <div class="product-badges"><span class="badge badge-sale">-25%</span></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Leather Tote"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Carry Co.</div><h3 class="product-name"><a href="product.html">Genuine Leather Tote Bag</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(312)</span></div><div class="product-price"><span class="price-current">$149.00</span><span class="price-original">$199.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="60">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-6"></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Slim Chinos"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Urban</div><h3 class="product-name"><a href="product.html">Slim Fit Chino Pants</a></h3><div class="product-rating"><div class="stars">★★★★☆</div><span class="rating-count">(89)</span></div><div class="product-price"><span class="price-current">$72.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-7"></div>
+              <div class="product-badges"><span class="badge badge-new">New</span></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Kids Jacket"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Tiny Style</div><h3 class="product-name"><a href="product.html">Kids Quilted Puffer Jacket</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(45)</span></div><div class="product-price"><span class="price-current">$54.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-8"></div>
+              <div class="product-badges"><span class="badge badge-sale">-40%</span></div>
+              <div class="product-actions">
+                <button class="product-action-btn wishlist-btn" data-name="Gold Necklace"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button>
+                <button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button>
+              </div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Adorn</div><h3 class="product-name"><a href="product.html">18K Gold-Plated Chain Necklace</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(187)</span></div><div class="product-price"><span class="price-current">$42.00</span><span class="price-original">$70.00</span></div></div>
+          </article>
+
+          <!-- 8 more products -->
+          <article class="product-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-2"></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Silk Blouse"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Essentials</div><h3 class="product-name"><a href="product.html">Flowing Silk Button Blouse</a></h3><div class="product-rating"><div class="stars">★★★★☆</div><span class="rating-count">(156)</span></div><div class="product-price"><span class="price-current">$96.00</span><span class="price-original">$120.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="60">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-4"></div>
+              <div class="product-badges"><span class="badge badge-hot">Popular</span></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Chelsea Boots"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Step Up</div><h3 class="product-name"><a href="product.html">Leather Chelsea Ankle Boots</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(378)</span></div><div class="product-price"><span class="price-current">$168.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-6"></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Cashmere Sweater"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Luxe Line</div><h3 class="product-name"><a href="product.html">Pure Cashmere V-Neck Sweater</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(421)</span></div><div class="product-price"><span class="price-current">$195.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-8"></div>
+              <div class="product-badges"><span class="badge badge-new">New</span></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Trench Coat"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Classic Co.</div><h3 class="product-name"><a href="product.html">Classic Trench Coat</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(289)</span></div><div class="product-price"><span class="price-current">$248.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-1"></div>
+              <div class="product-badges"><span class="badge badge-sale">-15%</span></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Maxi Skirt"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Studio</div><h3 class="product-name"><a href="product.html">Satin Pleated Maxi Skirt</a></h3><div class="product-rating"><div class="stars">★★★★☆</div><span class="rating-count">(67)</span></div><div class="product-price"><span class="price-current">$68.00</span><span class="price-original">$80.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="60">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-3"></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Knit Cardigan"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Essentials</div><h3 class="product-name"><a href="product.html">Oversized Knit Cardigan</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(143)</span></div><div class="product-price"><span class="price-current">$82.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-5"></div>
+              <div class="product-badges"><span class="badge badge-hot">Trending</span></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Denim Jacket"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Urban</div><h3 class="product-name"><a href="product.html">Classic Denim Jacket</a></h3><div class="product-rating"><div class="stars">★★★★☆</div><span class="rating-count">(234)</span></div><div class="product-price"><span class="price-current">$94.00</span></div></div>
+          </article>
+
+          <article class="product-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="product-media"><div class="product-img-placeholder prod-bg-7"></div>
+              <div class="product-actions"><button class="product-action-btn wishlist-btn" data-name="Watch"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></button><button class="product-action-btn" data-quickview><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg></button></div>
+              <button class="product-add-to-cart"><svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>Add to Cart</button>
+            </div>
+            <div class="product-info"><div class="product-brand">Adorn</div><h3 class="product-name"><a href="product.html">Minimalist Leather Strap Watch</a></h3><div class="product-rating"><div class="stars">★★★★★</div><span class="rating-count">(198)</span></div><div class="product-price"><span class="price-current">$225.00</span></div></div>
+          </article>
+
+        </div><!-- /products-grid -->
+
+        <!-- Pagination -->
+        <div class="shop-pagination">
+          <button class="page-btn" disabled>
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <button class="page-num active">1</button>
+          <button class="page-num">2</button>
+          <button class="page-num">3</button>
+          <span class="page-ellipsis">…</span>
+          <button class="page-num">12</button>
+          <button class="page-btn">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</div>
+
+<!-- Cart Drawer -->
+<aside class="cart-drawer">
+  <div class="cart-header">
+    <div style="display:flex;align-items:center;gap:10px"><h2 class="cart-title">Shopping Cart</h2><span class="cart-count-badge">0 items</span></div>
+    <button class="cart-close"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+  </div>
+  <div class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal"><span class="cart-subtotal-label">Subtotal</span><span class="cart-subtotal-price">$0.00</span></div>
+    <div class="cart-shipping-note"><span>✓ Free shipping</span> on this order!</div>
+    <div class="cart-actions">
+      <a href="cart.html" class="btn btn-outline">View Cart</a>
+      <a href="checkout.html" class="btn btn-primary">Checkout →</a>
+    </div>
+  </div>
+</aside>
+
+<!-- Quick View Modal -->
+<div class="modal-overlay">
+  <div class="quick-view-modal">
+    <div class="modal-gallery"><div class="modal-gallery-main"><div class="product-img-placeholder prod-bg-1"></div></div><div class="modal-gallery-thumbs"><div class="modal-thumb active prod-bg-1"></div><div class="modal-thumb prod-bg-2"></div><div class="modal-thumb prod-bg-3"></div></div></div>
+    <div class="modal-body">
+      <button class="modal-close"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+      <div class="modal-product-brand">Brand</div>
+      <h2 class="modal-product-name">Product Name</h2>
+      <div class="modal-rating"><div class="stars">★★★★★</div><span style="font-size:.8rem;color:var(--clr-text-light)">(128 reviews)</span></div>
+      <div class="modal-price"><span class="modal-price-current">$89.00</span><span class="modal-price-original"></span></div>
+      <div class="modal-option-label">Size</div>
+      <div class="modal-sizes"><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+      <div class="modal-option-label">Color</div>
+      <div class="modal-colors"><span class="color-swatch active" style="background:#c8a97e" data-color="Camel"></span><span class="color-swatch" style="background:#1a1a1a" data-color="Black"></span><span class="color-swatch" style="background:#e8d5c4" data-color="Cream"></span></div>
+      <div class="modal-add-row"><div class="modal-qty"><button class="modal-qty-btn">−</button><span class="modal-qty-num">1</span><button class="modal-qty-btn">+</button></div><button class="btn btn-primary modal-add-btn">Add to Cart</button></div>
+    </div>
+  </div>
+</div>
+
+<button class="back-to-top"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg></button>
+<div class="toast-container"></div>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — Clotya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/cart.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><rect width='36' height='36' rx='6' fill='%231a1a1a'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23c8a97e' font-size='20' font-family='Georgia'>C</text></svg>" />
+</head>
+<body>
+<div class="loading-screen" id="loader"><div class="loading-logo">Clot<span>ya</span></div><div class="loading-bar"><div class="loading-fill"></div></div></div>
+<div class="overlay-backdrop"></div>
+
+<div class="announcement-bar"><div class="container"><div class="announcement-slide"><div class="announcement-item">🔒 Secure Checkout — Your data is protected</div></div></div></div>
+
+<header class="site-header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo"><div class="logo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.13z"/></svg></div><div class="logo-text"><span class="logo-name">Clotya</span><span class="logo-tagline">Secure Checkout</span></div></a>
+      <div style="flex:1"></div>
+      <div class="header-actions">
+        <div style="display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--clr-text-mid)">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          SSL Secured
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero"><div class="container"><h1 class="page-hero-title">Checkout</h1><nav class="breadcrumb"><a href="index.html">Home</a><span>›</span><a href="cart.html">Cart</a><span>›</span><span>Checkout</span></nav></div></div>
+
+<section class="checkout-page">
+  <div class="container">
+
+    <div class="checkout-steps">
+      <div class="step completed"><span class="step-num">✓</span><span class="step-label">Cart</span></div>
+      <div class="step-line active"></div>
+      <div class="step active"><span class="step-num">2</span><span class="step-label">Details</span></div>
+      <div class="step-line"></div>
+      <div class="step"><span class="step-num">3</span><span class="step-label">Payment</span></div>
+      <div class="step-line"></div>
+      <div class="step"><span class="step-num">4</span><span class="step-label">Confirm</span></div>
+    </div>
+
+    <div class="checkout-layout">
+
+      <!-- Checkout Form -->
+      <div>
+        <!-- Contact -->
+        <div class="checkout-form-section" style="margin-bottom:24px">
+          <div class="form-section-header">
+            <span class="step-badge">1</span>
+            Contact Information
+          </div>
+          <div class="form-section-body">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">First Name <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="John" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="Smith" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email Address <span class="required">*</span></label>
+                <input type="email" class="form-input" placeholder="john@example.com" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-input" placeholder="+1 (555) 000-0000" />
+              </div>
+            </div>
+            <div class="form-row single">
+              <label class="sidebar-check" style="font-size:.83rem;gap:10px;cursor:pointer">
+                <input type="checkbox" style="accent-color:var(--clr-accent)" />
+                <span style="color:var(--clr-text-mid)">Sign up for exclusive offers and news</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shipping -->
+        <div class="checkout-form-section" style="margin-bottom:24px">
+          <div class="form-section-header">
+            <span class="step-badge">2</span>
+            Shipping Address
+          </div>
+          <div class="form-section-body">
+            <div class="form-row single">
+              <div class="form-group">
+                <label class="form-label">Country / Region <span class="required">*</span></label>
+                <select class="form-select">
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>Australia</option>
+                  <option>Canada</option>
+                  <option>Germany</option>
+                  <option>France</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row single">
+              <div class="form-group">
+                <label class="form-label">Street Address <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="123 Main Street, Apartment 4B" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">City <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="New York" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">State / Province</label>
+                <input type="text" class="form-input" placeholder="NY" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">ZIP / Postal Code <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="10001" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Company (Optional)</label>
+                <input type="text" class="form-input" placeholder="Acme Inc." />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shipping Method -->
+        <div class="checkout-form-section" style="margin-bottom:24px">
+          <div class="form-section-header"><span class="step-badge">3</span>Shipping Method</div>
+          <div class="form-section-body">
+            <div class="shipping-options">
+              <label class="shipping-option selected">
+                <input type="radio" name="shipping" checked />
+                <div class="shipping-option-body">
+                  <div class="shipping-option-name">Standard Shipping <span class="shipping-days">(5–7 business days)</span></div>
+                  <div class="shipping-option-price" style="color:var(--clr-green)">Free</div>
+                </div>
+              </label>
+              <label class="shipping-option">
+                <input type="radio" name="shipping" />
+                <div class="shipping-option-body">
+                  <div class="shipping-option-name">Express Shipping <span class="shipping-days">(2–3 business days)</span></div>
+                  <div class="shipping-option-price">$9.99</div>
+                </div>
+              </label>
+              <label class="shipping-option">
+                <input type="radio" name="shipping" />
+                <div class="shipping-option-body">
+                  <div class="shipping-option-name">Next Day Delivery <span class="shipping-days">(1 business day)</span></div>
+                  <div class="shipping-option-price">$19.99</div>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment -->
+        <div class="checkout-form-section">
+          <div class="form-section-header"><span class="step-badge">4</span>Payment</div>
+          <div class="form-section-body">
+            <div class="payment-tabs">
+              <button class="payment-tab active" data-payment="card">
+                <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                Credit Card
+              </button>
+              <button class="payment-tab" data-payment="paypal">
+                <span style="font-weight:800;color:#003087">Pay</span><span style="font-weight:800;color:#009cde">Pal</span>
+              </button>
+              <button class="payment-tab" data-payment="apple">
+                Apple Pay
+              </button>
+            </div>
+            <div class="payment-form" id="payment-card">
+              <div class="form-row single" style="margin-top:20px">
+                <div class="form-group">
+                  <label class="form-label">Card Number <span class="required">*</span></label>
+                  <input type="text" class="form-input" placeholder="1234 5678 9012 3456" maxlength="19" id="cardNumber" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Expiry Date <span class="required">*</span></label>
+                  <input type="text" class="form-input" placeholder="MM / YY" maxlength="7" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Security Code (CVV) <span class="required">*</span></label>
+                  <input type="text" class="form-input" placeholder="123" maxlength="4" />
+                </div>
+              </div>
+              <div class="form-row single">
+                <div class="form-group">
+                  <label class="form-label">Name on Card <span class="required">*</span></label>
+                  <input type="text" class="form-input" placeholder="John Smith" />
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:8px;font-size:.78rem;color:var(--clr-text-light)">
+                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                Your card details are encrypted and secure.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Order Summary Sidebar -->
+      <div class="order-summary" style="top:calc(var(--header-h) + 20px)">
+        <h3 class="summary-title">Order Summary</h3>
+
+        <div id="checkoutItems" style="margin-bottom:20px;display:flex;flex-direction:column;gap:14px">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="summary-divider"></div>
+        <div class="summary-row"><span>Subtotal</span><span id="coSubtotal">$0.00</span></div>
+        <div class="summary-row"><span>Shipping</span><span style="color:var(--clr-green)">Free</span></div>
+        <div class="summary-row"><span>Tax (8%)</span><span id="coTax">$0.00</span></div>
+        <div class="summary-divider"></div>
+        <div class="summary-row summary-total"><span>Total</span><span id="coTotal">$0.00</span></div>
+
+        <button class="btn btn-primary btn-lg" style="width:100%;justify-content:center;margin-top:24px" id="placeOrderBtn">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          Place Order
+        </button>
+
+        <p style="font-size:.72rem;color:var(--clr-text-light);text-align:center;margin-top:12px">
+          By placing your order, you agree to our <a href="#" style="color:var(--clr-accent)">Terms</a> and <a href="#" style="color:var(--clr-accent)">Privacy Policy</a>.
+        </p>
+
+        <div class="payment-methods" style="margin-top:20px">
+          <div class="payment-methods-title">Accepted Payments</div>
+          <div class="payment-methods-icons">
+            <span class="payment-icon">VISA</span>
+            <span class="payment-icon">MC</span>
+            <span class="payment-icon">AMEX</span>
+            <span class="payment-icon">PayPal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<button class="back-to-top"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg></button>
+<div class="toast-container"></div>
+
+<style>
+.shipping-options { display: flex; flex-direction: column; gap: 12px; }
+.shipping-option { display: flex; align-items: center; gap: 14px; padding: 16px; border: 1.5px solid var(--clr-border); border-radius: var(--radius-md); cursor: pointer; transition: border-color var(--transition-fast), background var(--transition-fast); }
+.shipping-option:has(input:checked), .shipping-option.selected { border-color: var(--clr-accent); background: rgba(200,169,126,.06); }
+.shipping-option input { accent-color: var(--clr-accent); width: 16px; height: 16px; }
+.shipping-option-body { flex: 1; display: flex; justify-content: space-between; align-items: center; }
+.shipping-option-name { font-size: .85rem; font-weight: var(--fw-medium); }
+.shipping-days { font-size: .75rem; font-weight: var(--fw-regular); color: var(--clr-text-light); }
+.shipping-option-price { font-size: .9rem; font-weight: var(--fw-semi); }
+.payment-tabs { display: flex; gap: 10px; flex-wrap: wrap; }
+.payment-tab { padding: 10px 20px; border: 1.5px solid var(--clr-border); border-radius: var(--radius-sm); font-size: .82rem; font-weight: var(--fw-medium); cursor: pointer; background: transparent; transition: all var(--transition-fast); display: flex; align-items: center; gap: 6px; }
+.payment-tab.active, .payment-tab:hover { border-color: var(--clr-accent); background: rgba(200,169,126,.08); }
+.checkout-item { display: flex; align-items: center; gap: 12px; }
+.checkout-item-img { width: 56px; height: 70px; border-radius: var(--radius-sm); flex-shrink: 0; }
+.checkout-item-details { flex: 1; }
+.checkout-item-name { font-size: .85rem; font-weight: var(--fw-medium); }
+.checkout-item-variant { font-size: .75rem; color: var(--clr-text-light); }
+.checkout-item-price { font-size: .9rem; font-weight: var(--fw-semi); color: var(--clr-accent); }
+</style>
+
+<script src="assets/js/main.js"></script>
+<script>
+(function() {
+  const cart = JSON.parse(localStorage.getItem('clotya_cart') || '[]');
+  const itemsEl = document.getElementById('checkoutItems');
+  const coSubtotal = document.getElementById('coSubtotal');
+  const coTax = document.getElementById('coTax');
+  const coTotal = document.getElementById('coTotal');
+
+  let subtotal = 0;
+  if (itemsEl) {
+    itemsEl.innerHTML = cart.map((item, i) => {
+      subtotal += item.price * item.qty;
+      return `<div class="checkout-item">
+        <div class="checkout-item-img prod-bg-${(i%8)+1}"></div>
+        <div class="checkout-item-details">
+          <div class="checkout-item-name">${item.name}</div>
+          <div class="checkout-item-variant">${item.variant} × ${item.qty}</div>
+        </div>
+        <div class="checkout-item-price">$${(item.price * item.qty).toFixed(2)}</div>
+      </div>`;
+    }).join('') || '<p style="font-size:.85rem;color:var(--clr-text-light)">No items in cart. <a href="shop.html" style="color:var(--clr-accent)">Shop now</a></p>';
+  }
+  const tax = subtotal * 0.08;
+  const total = subtotal + tax;
+  if (coSubtotal) coSubtotal.textContent = '$' + subtotal.toFixed(2);
+  if (coTax)      coTax.textContent = '$' + tax.toFixed(2);
+  if (coTotal)    coTotal.textContent = '$' + total.toFixed(2);
+
+  document.querySelectorAll('.payment-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.payment-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+
+  // Card number formatting
+  document.getElementById('cardNumber')?.addEventListener('input', function() {
+    this.value = this.value.replace(/\D/g,'').replace(/(.{4})/g,'$1 ').trim().slice(0,19);
+  });
+
+  document.getElementById('placeOrderBtn')?.addEventListener('click', function() {
+    this.textContent = 'Processing…';
+    this.disabled = true;
+    setTimeout(() => {
+      localStorage.removeItem('clotya_cart');
+      document.querySelectorAll('.cart-count').forEach(el => { el.textContent = '0'; el.style.display = 'none'; });
+      this.innerHTML = '✓ Order Placed!';
+      this.style.background = 'var(--clr-green)';
+      showToast('🎉 Order placed successfully! Thank you!');
+    }, 1800);
+  });
+})();
+</script>
+</body>
+</html>
